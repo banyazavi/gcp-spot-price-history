@@ -1,0 +1,7 @@
+{
+  "region": "asia-northeast3",
+  "unit": "USD per vCPU-month",
+  "prices": {
+    "2027-01-01": {"e2-standard": 16.22206, "e2-highmem": 21.86642, "e2-highcpu": 11.98879, "n1-standard": 23.7861375, "n1-highmem": 29.601865, "n1-highcpu": 17.758929, "n2-standard": 15.71836, "n2-highmem": 21.20212, "n2-highcpu": 11.60554, "n2d-standard": 9.63162, "n2d-highmem": 12.99254, "n2d-highcpu": 7.11093, "n4-standard": 23.0753, "n4-highmem": 30.2731, "n4-highcpu": 19.4764, "c2-standard": 6.51744, "c2d-standard": 14.1766, "c2d-highmem": 19.126, "c2d-highcpu": 11.7019, "c3-standard": 16.25418, "c3-highmem": 21.33206, "c3-highcpu": 13.71524, "c4-standard": 22.5059, "c4-highmem": 29.67742, "c4-highcpu": 19.36836}
+  }
+}
