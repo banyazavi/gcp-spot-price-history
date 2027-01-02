@@ -1,7 +1,7 @@
 {
   "region": "asia-northeast3",
   "unit": "USD per vCPU-month",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "prices": {
     "e2-standard": 16.22206,
     "e2-highmem": 21.86642,
